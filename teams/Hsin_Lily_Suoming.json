@@ -27,6 +27,7 @@
       "sizeFormatted": "61.17 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "coco",
       "details": {
         "version": 1,
         "scenes": [
@@ -81,6 +82,7 @@
       "sizeFormatted": "48.65 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
         "scenes": [

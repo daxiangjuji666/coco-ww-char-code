@@ -26,7 +26,8 @@
       "size": 3482,
       "sizeFormatted": "3.4 KB",
       "timestamp": 1789630460,
-      "modifiedAt": "2026-09-17T07:34:20.000Z"
+      "modifiedAt": "2026-09-17T07:34:20.000Z",
+      "style": "wheelchair"
     },
     {
       "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
@@ -46,6 +47,7 @@
       "sizeFormatted": "64.28 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
         "scenes": [
@@ -100,6 +102,7 @@
       "sizeFormatted": "77.81 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "coco",
       "details": {
         "version": 1,
         "scenes": [

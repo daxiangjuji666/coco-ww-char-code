@@ -27,6 +27,7 @@
       "sizeFormatted": "106.33 KB",
       "timestamp": 1798556078,
       "modifiedAt": "2026-12-29T14:54:38.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
         "scenes": [
@@ -81,6 +82,7 @@
       "sizeFormatted": "101.97 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "advanced",
       "details": {
         "version": 1,
         "scenes": [
@@ -135,6 +137,7 @@
       "sizeFormatted": "91.75 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "coco",
       "details": {
         "version": 1,
         "scenes": [
@@ -189,6 +192,7 @@
       "sizeFormatted": "35.39 KB",
       "timestamp": 1798713960,
       "modifiedAt": "2026-12-31T10:46:00.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
         "scenes": [

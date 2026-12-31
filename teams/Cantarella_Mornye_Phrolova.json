@@ -27,6 +27,7 @@
       "sizeFormatted": "99.31 KB",
       "timestamp": 1796975538,
       "modifiedAt": "2026-12-11T07:52:18.000Z",
+      "style": "wheelchair",
       "details": {
         "version": 1,
         "scenes": [
@@ -81,6 +82,7 @@
       "sizeFormatted": "98.92 KB",
       "timestamp": 1798548058,
       "modifiedAt": "2026-12-29T12:40:58.000Z",
+      "style": "wastes_upper",
       "details": {
         "version": 1,
         "scenes": [
@@ -134,6 +136,7 @@
       "sizeFormatted": "32.23 KB",
       "timestamp": 1798713952,
       "modifiedAt": "2026-12-31T10:45:52.000Z",
+      "style": "wastes_upper",
       "details": {
         "version": 1,
         "scenes": [
