@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 62,
-  "totalCodes": 90,
+  "totalTeams": 59,
+  "totalCodes": 87,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -120,70 +120,6 @@
             ],
             "notes": "爱安莫25s轮椅轴（安娜震谐模态）\n比较稳定的队伍，可以作为琳奈的替代"
           }
-        }
-      ]
-    },
-    {
-      "team": "Aemeath, Augusta, Baizhi",
-      "slug": "Aemeath_Augusta_Baizhi",
-      "members": [
-        "Aemeath",
-        "Augusta",
-        "Baizhi"
-      ],
-      "totalCodes": 1,
-      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Aemeath_Augusta_Baizhi.json",
-      "codes": [
-        {
-          "filename": "Aemeath_Augusta_Baizhi_11_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Augusta_Baizhi_11_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Augusta_Baizhi_11_1.0.0.zip",
-          "name": "Aemeath_Augusta_Baizhi",
-          "description": "11",
-          "author": "11",
-          "version": "1.0.0",
-          "team": "Aemeath, Augusta, Baizhi",
-          "members": [
-            "Aemeath",
-            "Augusta",
-            "Baizhi"
-          ],
-          "size": 3037,
-          "sizeFormatted": "2.97 KB",
-          "timestamp": 1787026177,
-          "modifiedAt": "2026-08-18T04:09:37.000Z"
-        }
-      ]
-    },
-    {
-      "team": "Aemeath, Brant, Calcharo",
-      "slug": "Aemeath_Brant_Calcharo",
-      "members": [
-        "Aemeath",
-        "Brant",
-        "Calcharo"
-      ],
-      "totalCodes": 1,
-      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Aemeath_Brant_Calcharo.json",
-      "codes": [
-        {
-          "filename": "Aemeath_Brant_Calcharo_3_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Brant_Calcharo_3_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Brant_Calcharo_3_1.0.0.zip",
-          "name": "Aemeath_Brant_Calcharo",
-          "description": "3",
-          "author": "3",
-          "version": "1.0.0",
-          "team": "Aemeath, Brant, Calcharo",
-          "members": [
-            "Aemeath",
-            "Brant",
-            "Calcharo"
-          ],
-          "size": 2957,
-          "sizeFormatted": "2.89 KB",
-          "timestamp": 1787026177,
-          "modifiedAt": "2026-08-18T04:09:37.000Z"
         }
       ]
     },
@@ -639,38 +575,6 @@
             ],
             "notes": "爱琳莫进阶轮椅轴优化版\n实机已跑通，在原有作者的基础上进行了识别和操作上的优化，复现难度低，矩阵深塔最好小爱起手，海墟上半莫宁起手应该也是可以打的。实测一圈约48~52秒。\nv3.1.0：修复了莫宁可能R的CD未好，导致流程错误的问题\nv3.2.0：莫宁R没好不再原地等，直接空中A，途中R好了再插进去放\n提醒：画面16:9、默认键位、HUD不缩放"
           }
-        }
-      ]
-    },
-    {
-      "team": "Augusta, Baizhi, Buling",
-      "slug": "Augusta_Baizhi_Buling",
-      "members": [
-        "Augusta",
-        "Baizhi",
-        "Buling"
-      ],
-      "totalCodes": 1,
-      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Augusta_Baizhi_Buling.json",
-      "codes": [
-        {
-          "filename": "Augusta_Baizhi_Buling_4_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Augusta_Baizhi_Buling_4_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Augusta_Baizhi_Buling_4_1.0.0.zip",
-          "name": "Augusta_Baizhi_Buling",
-          "description": "4",
-          "author": "4",
-          "version": "1.0.0",
-          "team": "Augusta, Baizhi, Buling",
-          "members": [
-            "Augusta",
-            "Baizhi",
-            "Buling"
-          ],
-          "size": 2706,
-          "sizeFormatted": "2.64 KB",
-          "timestamp": 1787026177,
-          "modifiedAt": "2026-08-18T04:09:37.000Z"
         }
       ]
     },
