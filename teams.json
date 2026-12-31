@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
   "totalTeams": 62,
-  "totalCodes": 88,
+  "totalCodes": 90,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -227,7 +227,7 @@
         "Chisa",
         "Denia"
       ],
-      "totalCodes": 3,
+      "totalCodes": 4,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Aemeath_Chisa_Denia.json",
       "codes": [
         {
@@ -390,6 +390,59 @@
               }
             ],
             "notes": "爱达千三光翼5R2椰果轴\n实机已跑通（启动+循环，由于转火未能实现最后一个R2），复现难度极高，需要宝箱怪启动，网络无波动，在关闭游戏内插帧的情况下，需要稳定60帧及以上\nTips：如果发现启动轴最后爱弥斯变奏入场强化E没有亮起就重开\n如果发现启动轴爱弥斯仅在达尼娅R2后变奏一次，但强化E亮起 需要重开\n如果发现启动轴最后爱弥斯两次变奏入场成功，且强化E亮起，但是在R1释放前灭了，也视为失败，需要重开\n成功启动的标志为启动轴爱弥斯两次变奏入场且R1后能够接上强化E 此为完美复现\n如果失败，可以开关一下自动战斗的开关，可以更快的进行下次尝试\n备注：共效仅为参考"
+          }
+        },
+        {
+          "filename": "爱达千聚爆25S轮椅轴_来生茜_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%88%B1%E8%BE%BE%E5%8D%83%E8%81%9A%E7%88%8625S%E8%BD%AE%E6%A4%85%E8%BD%B4_%E6%9D%A5%E7%94%9F%E8%8C%9C_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%88%B1%E8%BE%BE%E5%8D%83%E8%81%9A%E7%88%8625S%E8%BD%AE%E6%A4%85%E8%BD%B4_%E6%9D%A5%E7%94%9F%E8%8C%9C_1.0.0.zip",
+          "name": "爱达千聚爆25S轮椅轴",
+          "description": "实测爱6 119.2%，达0 166.4%，千0 120%，共鸣链应该无影响。复现成功率极高，附加了转火保护不会空二段大招\n场景：矩阵\n样本：60爱弥斯 00达妮娅 00千咲\n位置：1号位爱弥斯 2号位达妮娅 3号位千咲\n共效：爱弥斯105 达妮娅115 千咲120",
+          "author": "来生茜",
+          "version": "1.0.0",
+          "team": "Aemeath, Chisa, Denia",
+          "members": [
+            "Aemeath",
+            "Chisa",
+            "Denia"
+          ],
+          "size": 36240,
+          "sizeFormatted": "35.39 KB",
+          "timestamp": 1798713960,
+          "modifiedAt": "2026-12-31T10:46:00.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 105
+              },
+              {
+                "char": "Denia",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 115
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 120
+              }
+            ],
+            "notes": "实测爱6 119.2%，达0 166.4%，千0 120%，共鸣链应该无影响。复现成功率极高，附加了转火保护不会空二段大招"
           }
         }
       ]
@@ -1197,7 +1250,7 @@
         "Mornye",
         "Phrolova"
       ],
-      "totalCodes": 2,
+      "totalCodes": 3,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Cantarella_Mornye_Phrolova.json",
       "codes": [
         {
@@ -1305,6 +1358,59 @@
               }
             ],
             "notes": "弗坎莫海墟上半轮切轴"
+          }
+        },
+        {
+          "filename": "弗坎莫·海墟（仅限上半）_KitsuneX07_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BC%97%E5%9D%8E%E8%8E%AB%C2%B7%E6%B5%B7%E5%A2%9F%EF%BC%88%E4%BB%85%E9%99%90%E4%B8%8A%E5%8D%8A%EF%BC%89_KitsuneX07_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BC%97%E5%9D%8E%E8%8E%AB%C2%B7%E6%B5%B7%E5%A2%9F%EF%BC%88%E4%BB%85%E9%99%90%E4%B8%8A%E5%8D%8A%EF%BC%89_KitsuneX07_1.0.0.zip",
+          "name": "弗坎莫·海墟（仅限上半）",
+          "description": "仅限海墟上半。从第二次一日谱起，定音后立即切莫宁开大停表，争取跨波清怪。\n场景：海墟\n样本：60弗洛洛 10坎特蕾拉 10莫宁\n位置：1号位弗洛洛 2号位坎特蕾拉 3号位莫宁\n共效：弗洛洛100 坎特蕾拉130 莫宁260\n按卡片站位，弗洛洛首发。开启共鸣解放，开场需全队满协奏。\n弗洛洛至少 2 链，坎、莫不限链。请在角色库填好莫宁链数，零链时跳过首轮重击。\n三人武器不限，莫宁实测使用五精协奏武器。卡片链数为实测配置，共鸣效率为参考值。\n主声骸依次为梦魇赫卡忒（冷却 25 秒）、罗蕾莱、炉芯机骸。\n参考水月妃宫连月 BV1diNFzxEow P1、楽山的弗坎莫 v1.1.1 和锁散维的头像白圈判定。\n2026-12-21海墟紫色信物顶抗测试6600+分，弗洛洛有点穿不动暗抗3C，基本认为是本轴在测试练度下限分，仍能轻松打满。",
+          "author": "KitsuneX07",
+          "version": "1.0.0",
+          "team": "Cantarella, Mornye, Phrolova",
+          "members": [
+            "Cantarella",
+            "Mornye",
+            "Phrolova"
+          ],
+          "size": 33006,
+          "sizeFormatted": "32.23 KB",
+          "timestamp": 1798713952,
+          "modifiedAt": "2026-12-31T10:45:52.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "wastes"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Phrolova",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 100
+              },
+              {
+                "char": "Cantarella",
+                "chain": 1,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 130
+              },
+              {
+                "char": "Mornye",
+                "chain": 1,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 260
+              }
+            ],
+            "notes": "仅限海墟上半。从第二次一日谱起，定音后立即切莫宁开大停表，争取跨波清怪。\n按卡片站位，弗洛洛首发。开启共鸣解放，开场需全队满协奏。\n弗洛洛至少 2 链，坎、莫不限链。请在角色库填好莫宁链数，零链时跳过首轮重击。\n三人武器不限，莫宁实测使用五精协奏武器。卡片链数为实测配置，共鸣效率为参考值。\n主声骸依次为梦魇赫卡忒（冷却 25 秒）、罗蕾莱、炉芯机骸。\n参考水月妃宫连月 BV1diNFzxEow P1、楽山的弗坎莫 v1.1.1 和锁散维的头像白圈判定。\n2026-12-21海墟紫色信物顶抗测试6600+分，弗洛洛有点穿不动暗抗3C，基本认为是本轴在测试练度下限分，仍能轻松打满。"
           }
         }
       ]

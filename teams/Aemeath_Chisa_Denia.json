@@ -6,7 +6,7 @@
     "Chisa",
     "Denia"
   ],
-  "totalCodes": 3,
+  "totalCodes": 4,
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Aemeath_Chisa_Denia.json",
   "codes": [
     {
@@ -169,6 +169,59 @@
           }
         ],
         "notes": "爱达千三光翼5R2椰果轴\n实机已跑通（启动+循环，由于转火未能实现最后一个R2），复现难度极高，需要宝箱怪启动，网络无波动，在关闭游戏内插帧的情况下，需要稳定60帧及以上\nTips：如果发现启动轴最后爱弥斯变奏入场强化E没有亮起就重开\n如果发现启动轴爱弥斯仅在达尼娅R2后变奏一次，但强化E亮起 需要重开\n如果发现启动轴最后爱弥斯两次变奏入场成功，且强化E亮起，但是在R1释放前灭了，也视为失败，需要重开\n成功启动的标志为启动轴爱弥斯两次变奏入场且R1后能够接上强化E 此为完美复现\n如果失败，可以开关一下自动战斗的开关，可以更快的进行下次尝试\n备注：共效仅为参考"
+      }
+    },
+    {
+      "filename": "爱达千聚爆25S轮椅轴_来生茜_1.0.0.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%88%B1%E8%BE%BE%E5%8D%83%E8%81%9A%E7%88%8625S%E8%BD%AE%E6%A4%85%E8%BD%B4_%E6%9D%A5%E7%94%9F%E8%8C%9C_1.0.0.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%88%B1%E8%BE%BE%E5%8D%83%E8%81%9A%E7%88%8625S%E8%BD%AE%E6%A4%85%E8%BD%B4_%E6%9D%A5%E7%94%9F%E8%8C%9C_1.0.0.zip",
+      "name": "爱达千聚爆25S轮椅轴",
+      "description": "实测爱6 119.2%，达0 166.4%，千0 120%，共鸣链应该无影响。复现成功率极高，附加了转火保护不会空二段大招\n场景：矩阵\n样本：60爱弥斯 00达妮娅 00千咲\n位置：1号位爱弥斯 2号位达妮娅 3号位千咲\n共效：爱弥斯105 达妮娅115 千咲120",
+      "author": "来生茜",
+      "version": "1.0.0",
+      "team": "Aemeath, Chisa, Denia",
+      "members": [
+        "Aemeath",
+        "Chisa",
+        "Denia"
+      ],
+      "size": 36240,
+      "sizeFormatted": "35.39 KB",
+      "timestamp": 1798713960,
+      "modifiedAt": "2026-12-31T10:46:00.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Aemeath",
+            "chain": 6,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 105
+          },
+          {
+            "char": "Denia",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 115
+          },
+          {
+            "char": "Chisa",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": 120
+          }
+        ],
+        "notes": "实测爱6 119.2%，达0 166.4%，千0 120%，共鸣链应该无影响。复现成功率极高，附加了转火保护不会空二段大招"
       }
     }
   ]
