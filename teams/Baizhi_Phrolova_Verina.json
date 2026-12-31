@@ -26,7 +26,11 @@
       "size": 4124,
       "sizeFormatted": "4.03 KB",
       "timestamp": 1791477164,
-      "modifiedAt": "2026-10-08T16:32:44.000Z"
+      "modifiedAt": "2026-10-08T16:32:44.000Z",
+      "style": "farm4c",
+      "scenes": [
+        "farm4c"
+      ]
     },
     {
       "filename": "速刷4C_奉眠_1.0.1.zip",
@@ -45,7 +49,11 @@
       "size": 6843,
       "sizeFormatted": "6.68 KB",
       "timestamp": 1791740299,
-      "modifiedAt": "2026-10-11T17:38:19.000Z"
+      "modifiedAt": "2026-10-11T17:38:19.000Z",
+      "style": "farm4c",
+      "scenes": [
+        "farm4c"
+      ]
     }
   ]
 }

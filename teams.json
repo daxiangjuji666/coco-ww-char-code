@@ -33,7 +33,11 @@
           "size": 4124,
           "sizeFormatted": "4.03 KB",
           "timestamp": 1791477164,
-          "modifiedAt": "2026-10-08T16:32:44.000Z"
+          "modifiedAt": "2026-10-08T16:32:44.000Z",
+          "style": "farm4c",
+          "scenes": [
+            "farm4c"
+          ]
         },
         {
           "filename": "速刷4C_奉眠_1.0.1.zip",
@@ -52,7 +56,11 @@
           "size": 6843,
           "sizeFormatted": "6.68 KB",
           "timestamp": 1791740299,
-          "modifiedAt": "2026-10-11T17:38:19.000Z"
+          "modifiedAt": "2026-10-11T17:38:19.000Z",
+          "style": "farm4c",
+          "scenes": [
+            "farm4c"
+          ]
         }
       ]
     },
@@ -152,7 +160,11 @@
           "size": 25734,
           "sizeFormatted": "25.13 KB",
           "timestamp": 1792605059,
-          "modifiedAt": "2026-10-21T17:50:59.000Z"
+          "modifiedAt": "2026-10-21T17:50:59.000Z",
+          "style": "farm4c",
+          "scenes": [
+            "farm4c"
+          ]
         }
       ]
     },
@@ -417,7 +429,12 @@
           "sizeFormatted": "5.28 KB",
           "timestamp": 1787107898,
           "modifiedAt": "2026-08-19T02:51:38.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         },
         {
           "filename": "Aemeath_Lynae_Mornye_楽山_1.1.0.zip",
@@ -807,7 +824,10 @@
           "sizeFormatted": "37.62 KB",
           "timestamp": 1791854975,
           "modifiedAt": "2026-10-13T01:29:35.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "general"
+          ]
         },
         {
           "filename": "心卜雷_亦_1.0.0.zip",
@@ -827,7 +847,10 @@
           "sizeFormatted": "50.78 KB",
           "timestamp": 1791607592,
           "modifiedAt": "2026-10-10T04:46:32.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "general"
+          ]
         }
       ]
     },
@@ -996,7 +1019,12 @@
           "sizeFormatted": "18.57 KB",
           "timestamp": 1789184720,
           "modifiedAt": "2026-09-12T03:45:20.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -1029,7 +1057,12 @@
           "sizeFormatted": "10.58 KB",
           "timestamp": 1787901120,
           "modifiedAt": "2026-08-28T07:12:00.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -1130,7 +1163,12 @@
           "sizeFormatted": "31.45 KB",
           "timestamp": 1792660375,
           "modifiedAt": "2026-10-22T09:12:55.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -1163,7 +1201,11 @@
           "sizeFormatted": "15.4 KB",
           "timestamp": 1790267091,
           "modifiedAt": "2026-09-24T16:24:51.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         }
       ]
     },
@@ -1440,7 +1482,11 @@
           "sizeFormatted": "14.86 KB",
           "timestamp": 1791858986,
           "modifiedAt": "2026-10-13T02:36:26.000Z",
-          "style": "coco"
+          "style": "coco",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         },
         {
           "filename": "Cartethyia_Chisa_Ciaccona_宇哥哥_1.0.0.zip",
@@ -1460,7 +1506,11 @@
           "sizeFormatted": "11.98 KB",
           "timestamp": 1791828467,
           "modifiedAt": "2026-10-12T18:07:47.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         },
         {
           "filename": "Cartethyia_Chisa_Ciaccona_楽山_1.0.0.zip",
@@ -1753,7 +1803,10 @@
           "sizeFormatted": "47.87 KB",
           "timestamp": 1792062711,
           "modifiedAt": "2026-10-15T11:11:51.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "general"
+          ]
         }
       ]
     },
@@ -1978,6 +2031,7 @@
           "sizeFormatted": "11.01 KB",
           "timestamp": 1797957551,
           "modifiedAt": "2026-12-22T16:39:11.000Z",
+          "style": "farm4c",
           "details": {
             "version": 1,
             "scenes": [
@@ -2043,7 +2097,11 @@
           "size": 4509,
           "sizeFormatted": "4.4 KB",
           "timestamp": 1792320479,
-          "modifiedAt": "2026-10-18T10:47:59.000Z"
+          "modifiedAt": "2026-10-18T10:47:59.000Z",
+          "style": "farm4c",
+          "scenes": [
+            "farm4c"
+          ]
         }
       ]
     },
@@ -2076,7 +2134,11 @@
           "sizeFormatted": "14.76 KB",
           "timestamp": 1797125493,
           "modifiedAt": "2026-12-13T01:31:33.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         }
       ]
     },
@@ -2109,7 +2171,12 @@
           "sizeFormatted": "3.4 KB",
           "timestamp": 1789630460,
           "modifiedAt": "2026-09-17T07:34:20.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
@@ -2676,7 +2743,12 @@
           "sizeFormatted": "21.11 KB",
           "timestamp": 1787153687,
           "modifiedAt": "2026-08-19T15:34:47.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip",
@@ -2696,7 +2768,12 @@
           "sizeFormatted": "21.11 KB",
           "timestamp": 1787153724,
           "modifiedAt": "2026-08-19T15:35:24.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         },
         {
           "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip",
@@ -2783,7 +2860,12 @@
           "sizeFormatted": "16.04 KB",
           "timestamp": 1787886161,
           "modifiedAt": "2026-08-28T03:02:41.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -2816,7 +2898,12 @@
           "sizeFormatted": "4.99 KB",
           "timestamp": 1789630476,
           "modifiedAt": "2026-09-17T07:34:36.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -3274,7 +3361,10 @@
           "sizeFormatted": "64.62 KB",
           "timestamp": 1792940285,
           "modifiedAt": "2026-10-25T14:58:05.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "general"
+          ]
         }
       ]
     },
@@ -3375,7 +3465,12 @@
           "sizeFormatted": "26.19 KB",
           "timestamp": 1793101222,
           "modifiedAt": "2026-10-27T11:40:22.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -3544,7 +3639,12 @@
           "sizeFormatted": "56.22 KB",
           "timestamp": 1788858078,
           "modifiedAt": "2026-09-08T09:01:18.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower",
+            "wastes"
+          ]
         }
       ]
     },
@@ -3850,7 +3950,11 @@
           "sizeFormatted": "85.03 KB",
           "timestamp": 1792306088,
           "modifiedAt": "2026-10-18T06:48:08.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         }
       ]
     },
@@ -3939,7 +4043,11 @@
           "sizeFormatted": "19.85 KB",
           "timestamp": 1787888368,
           "modifiedAt": "2026-08-28T03:39:28.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         },
         {
           "filename": "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip",
@@ -3959,7 +4067,11 @@
           "sizeFormatted": "96.05 KB",
           "timestamp": 1791619716,
           "modifiedAt": "2026-10-10T08:08:36.000Z",
-          "style": "advanced"
+          "style": "advanced",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         }
       ]
     },
@@ -4333,7 +4445,11 @@
           "sizeFormatted": "11.46 KB",
           "timestamp": 1792911093,
           "modifiedAt": "2026-10-25T06:51:33.000Z",
-          "style": "wheelchair"
+          "style": "wheelchair",
+          "scenes": [
+            "matrix",
+            "tower"
+          ]
         }
       ]
     },

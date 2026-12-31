@@ -27,7 +27,11 @@
       "sizeFormatted": "11.46 KB",
       "timestamp": 1792911093,
       "modifiedAt": "2026-10-25T06:51:33.000Z",
-      "style": "wheelchair"
+      "style": "wheelchair",
+      "scenes": [
+        "matrix",
+        "tower"
+      ]
     }
   ]
 }

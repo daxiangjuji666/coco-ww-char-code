@@ -83,7 +83,11 @@
       "sizeFormatted": "19.85 KB",
       "timestamp": 1787888368,
       "modifiedAt": "2026-08-28T03:39:28.000Z",
-      "style": "wheelchair"
+      "style": "wheelchair",
+      "scenes": [
+        "matrix",
+        "tower"
+      ]
     },
     {
       "filename": "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip",
@@ -103,7 +107,11 @@
       "sizeFormatted": "96.05 KB",
       "timestamp": 1791619716,
       "modifiedAt": "2026-10-10T08:08:36.000Z",
-      "style": "advanced"
+      "style": "advanced",
+      "scenes": [
+        "matrix",
+        "tower"
+      ]
     }
   ]
 }

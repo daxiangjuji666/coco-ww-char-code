@@ -247,7 +247,12 @@
       "sizeFormatted": "21.11 KB",
       "timestamp": 1787153687,
       "modifiedAt": "2026-08-19T15:34:47.000Z",
-      "style": "wheelchair"
+      "style": "wheelchair",
+      "scenes": [
+        "matrix",
+        "tower",
+        "wastes"
+      ]
     },
     {
       "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip",
@@ -267,7 +272,12 @@
       "sizeFormatted": "21.11 KB",
       "timestamp": 1787153724,
       "modifiedAt": "2026-08-19T15:35:24.000Z",
-      "style": "advanced"
+      "style": "advanced",
+      "scenes": [
+        "matrix",
+        "tower",
+        "wastes"
+      ]
     },
     {
       "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip",

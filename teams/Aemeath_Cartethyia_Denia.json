@@ -26,7 +26,11 @@
       "size": 25734,
       "sizeFormatted": "25.13 KB",
       "timestamp": 1792605059,
-      "modifiedAt": "2026-10-21T17:50:59.000Z"
+      "modifiedAt": "2026-10-21T17:50:59.000Z",
+      "style": "farm4c",
+      "scenes": [
+        "farm4c"
+      ]
     }
   ]
 }

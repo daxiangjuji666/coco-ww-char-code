@@ -27,7 +27,12 @@
       "sizeFormatted": "5.28 KB",
       "timestamp": 1787107898,
       "modifiedAt": "2026-08-19T02:51:38.000Z",
-      "style": "wheelchair"
+      "style": "wheelchair",
+      "scenes": [
+        "matrix",
+        "tower",
+        "wastes"
+      ]
     },
     {
       "filename": "Aemeath_Lynae_Mornye_楽山_1.1.0.zip",

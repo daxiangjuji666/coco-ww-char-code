@@ -27,7 +27,11 @@
       "sizeFormatted": "14.86 KB",
       "timestamp": 1791858986,
       "modifiedAt": "2026-10-13T02:36:26.000Z",
-      "style": "coco"
+      "style": "coco",
+      "scenes": [
+        "matrix",
+        "tower"
+      ]
     },
     {
       "filename": "Cartethyia_Chisa_Ciaccona_宇哥哥_1.0.0.zip",
@@ -47,7 +51,11 @@
       "sizeFormatted": "11.98 KB",
       "timestamp": 1791828467,
       "modifiedAt": "2026-10-12T18:07:47.000Z",
-      "style": "advanced"
+      "style": "advanced",
+      "scenes": [
+        "matrix",
+        "tower"
+      ]
     },
     {
       "filename": "Cartethyia_Chisa_Ciaccona_楽山_1.0.0.zip",
