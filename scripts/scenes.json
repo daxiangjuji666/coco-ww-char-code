@@ -1,0 +1,32 @@
+{
+  "_说明": "工坊里每份代码适合的场景, 按 codes/ 下的文件名。matrix 矩阵 / tower 深塔 / wastes 海墟 / farm4c 刷4C / general 通用(所有场景都算, 不和别的一起写)。只给包里没填配置(details)的老包用, 作者在导出窗口填了的以作者的为准。",
+  "scenes": {
+    "2弗维速刷boss_琉璃_1.0.0.zip": ["farm4c"],
+    "Aemeath_Cartethyia_Denia_なななのです_1.1.0.zip": ["farm4c"],
+    "Aemeath_Lynae_Mornye_来地球这么久，想过家吗？_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Buling_Hsin_Rover_coyomii_1.0.1.zip": ["general"],
+    "Buling_Phrolova_Verina_Desolatehao_1.2.0.zip": ["matrix", "tower", "wastes"],
+    "Camellya_Sanhua_Verina_cm&01椿、6散华+1千古、1维里奈+1奇幻变奏_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Cantarella_Galbrena_Phrolova_EEEEEEEEdison_1.1.0.zip": ["matrix", "tower", "wastes"],
+    "Cantarella_Jinhsi_Phrolova_EEEEEEEEdison_1.0.0.zip": ["matrix", "tower"],
+    "Cartethyia_Chisa_Ciaccona_rain-z_1.0.0.zip": ["matrix", "tower"],
+    "Cartethyia_Chisa_Ciaccona_宇哥哥_1.0.0.zip": ["matrix", "tower"],
+    "Chisa_Hiyuki_Lucilla_coyomii_1.0.0.zip": ["general"],
+    "Chixia_Phrolova_Verina_琉璃_1.0.1.zip": ["farm4c"],
+    "Danjin_Rover_Shorekeeper_Link_1.0.0.zip": ["matrix", "tower"],
+    "Denia_Mornye_Qingxiao_Kexeyna_1.0.2.zip": ["matrix", "tower", "wastes"],
+    "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Hiyuki_Lucilla_Verina_a38999_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Hiyuki_Lynae_Suisui_Kexeyna_1.0.2.zip": ["matrix", "tower", "wastes"],
+    "Iuno_Lynae_Verina_天煞_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Jiyan_Mortefi_Verina_芝士奶酪_1.0.0.zip": ["matrix", "tower", "wastes"],
+    "Mortefi_Suisui_Yangyang__Xuanling_凡衡_1.0.0.zip": ["matrix", "tower"],
+    "Phoebe_Rover_Zani_EEEEEEEEdison_1.0.0.zip": ["matrix", "tower"],
+    "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip": ["matrix", "tower"],
+    "心卜雷_亦_1.0.0.zip": ["general"],
+    "心锁守轮椅轴日常.zip": ["general"],
+    "心锁维矩阵2分4R_Spark_1.0.0.zip": ["matrix", "tower"],
+    "速刷4C_奉眠_1.0.1.zip": ["farm4c"]
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "_说明": "工坊里每份代码的定位, 按 codes/ 下的文件名。coco 椰果 / advanced 进阶 / wheelchair 轮椅 / wastes_upper 海墟上半。只给包里没填定位的用(导出窗口加「定位」之前导出的), 作者在导出窗口填了的以作者的为准。刷 4C 的和测试包不标。",
+  "_说明": "工坊里每份代码的定位, 按 codes/ 下的文件名。coco 椰果 / advanced 进阶 / wheelchair 轮椅 / wastes_upper 海墟上半 / farm4c 刷4C。只给包里没填定位的用(导出窗口加「定位」之前导出的), 作者在导出窗口填了的以作者的为准。测试包不标。",
   "styles": {
     "Aemeath_Chisa_Denia_楽山_1.0.1.zip": "coco",
     "Aemeath_Lynae_Mornye_楽山_1.1.0.zip": "coco",
@@ -82,6 +82,11 @@
     "珂卜守矩阵循环_来生茜_1.0.1.zip": "wheelchair",
     "Cantarella_Mornye_Phrolova_笑嘻Biss_1.0.5.zip": "wastes_upper",
     "弗坎莫·海墟（仅限上半）_KitsuneX07_1.0.0.zip": "wastes_upper",
-    "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip": "wastes_upper"
+    "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.7.zip": "wastes_upper",
+    "2弗维速刷boss_琉璃_1.0.0.zip": "farm4c",
+    "Aemeath_Cartethyia_Denia_なななのです_1.1.0.zip": "farm4c",
+    "Chixia_Hiyuki_Youhu_楽山_1.1.0.zip": "farm4c",
+    "Chixia_Phrolova_Verina_琉璃_1.0.1.zip": "farm4c",
+    "速刷4C_奉眠_1.0.1.zip": "farm4c"
   }
 }

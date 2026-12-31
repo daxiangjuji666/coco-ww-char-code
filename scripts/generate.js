@@ -9,6 +9,7 @@ const TEAMS_DIR = path.join(ROOT_DIR, 'teams');
 const TEAMS_JSON_PATH = path.join(ROOT_DIR, 'teams.json');
 const INDEX_HTML_PATH = path.join(ROOT_DIR, 'index.html');
 const STYLES_JSON_PATH = path.join(__dirname, 'styles.json');
+const SCENES_JSON_PATH = path.join(__dirname, 'scenes.json');
 
 // OK-WW 椰果版的工坊: 不挂自定义域名, 索引和压缩包都直接走仓库的 raw 地址。
 const REPO = 'wk321425/coco-ww-char-code';
@@ -72,8 +73,8 @@ function getGithubRepo() {
   return REPO;
 }
 
-// 定位(椰果/进阶/轮椅/海墟上半): 作者在导出窗口填了的用作者的, 没填的查 scripts/styles.json
-const STYLES = ['coco', 'advanced', 'wheelchair', 'wastes_upper'];
+// 定位(椰果/进阶/轮椅/海墟上半/刷4C): 作者在导出窗口填了的用作者的, 没填的查 scripts/styles.json
+const STYLES = ['coco', 'advanced', 'wheelchair', 'wastes_upper', 'farm4c'];
 
 function loadStyles() {
   try {
@@ -86,6 +87,24 @@ function loadStyles() {
 
 function pickStyle(details, file, styles) {
   return [details && details.style, styles[file]].find(style => STYLES.includes(style));
+}
+
+// 场景: 作者在导出窗口填了的已经在 details 里, 只给没有 details 的老包查 scripts/scenes.json
+const SCENES = ['matrix', 'tower', 'wastes', 'farm4c', 'general'];
+
+function loadScenes() {
+  try {
+    return JSON.parse(fs.readFileSync(SCENES_JSON_PATH, 'utf8')).scenes || {};
+  } catch (err) {
+    console.error('[ERROR] Failed to read scripts/scenes.json:', err.message);
+    return {};
+  }
+}
+
+function pickScenes(details, file, scenes) {
+  if (details || !Array.isArray(scenes[file])) return undefined;
+  const picked = SCENES.filter(scene => scenes[file].includes(scene));
+  return picked.length ? picked : undefined;
 }
 
 function parseZipFiles() {
@@ -102,6 +121,7 @@ function parseZipFiles() {
 
   const results = [];
   const styles = loadStyles();
+  const scenes = loadScenes();
 
   for (const file of zipFiles) {
     const zipPath = path.join(CODES_DIR, file);
@@ -151,6 +171,7 @@ function parseZipFiles() {
       description,
       details,
       style: pickStyle(details, file, styles),
+      scenes: pickScenes(details, file, scenes),
       team,
       members,
       size: stats.size,
@@ -955,6 +976,7 @@ function main() {
         timestamp: c.timestamp,
         modifiedAt: c.modifiedAt,
         ...(c.style ? { style: c.style } : {}),
+        ...(c.scenes ? { scenes: c.scenes } : {}),
         ...(c.details ? { details: c.details } : {})
       }))
     };
