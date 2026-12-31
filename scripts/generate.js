@@ -8,6 +8,7 @@ const CODES_DIR = path.join(ROOT_DIR, 'codes');
 const TEAMS_DIR = path.join(ROOT_DIR, 'teams');
 const TEAMS_JSON_PATH = path.join(ROOT_DIR, 'teams.json');
 const INDEX_HTML_PATH = path.join(ROOT_DIR, 'index.html');
+const STYLES_JSON_PATH = path.join(__dirname, 'styles.json');
 
 // OK-WW 椰果版的工坊: 不挂自定义域名, 索引和压缩包都直接走仓库的 raw 地址。
 const REPO = 'wk321425/coco-ww-char-code';
@@ -71,6 +72,22 @@ function getGithubRepo() {
   return REPO;
 }
 
+// 定位(椰果/进阶/轮椅/海墟上半): 作者在导出窗口填了的用作者的, 没填的查 scripts/styles.json
+const STYLES = ['coco', 'advanced', 'wheelchair', 'wastes_upper'];
+
+function loadStyles() {
+  try {
+    return JSON.parse(fs.readFileSync(STYLES_JSON_PATH, 'utf8')).styles || {};
+  } catch (err) {
+    console.error('[ERROR] Failed to read scripts/styles.json:', err.message);
+    return {};
+  }
+}
+
+function pickStyle(details, file, styles) {
+  return [details && details.style, styles[file]].find(style => STYLES.includes(style));
+}
+
 function parseZipFiles() {
   if (!fs.existsSync(CODES_DIR)) {
     console.warn(`[WARN] Codes directory not found at ${CODES_DIR}. Creating it...`);
@@ -84,6 +101,7 @@ function parseZipFiles() {
   console.log(`[INFO] Found ${zipFiles.length} zip files in codes/`);
 
   const results = [];
+  const styles = loadStyles();
 
   for (const file of zipFiles) {
     const zipPath = path.join(CODES_DIR, file);
@@ -132,6 +150,7 @@ function parseZipFiles() {
       version,
       description,
       details,
+      style: pickStyle(details, file, styles),
       team,
       members,
       size: stats.size,
@@ -935,6 +954,7 @@ function main() {
         sizeFormatted: c.sizeFormatted,
         timestamp: c.timestamp,
         modifiedAt: c.modifiedAt,
+        ...(c.style ? { style: c.style } : {}),
         ...(c.details ? { details: c.details } : {})
       }))
     };
