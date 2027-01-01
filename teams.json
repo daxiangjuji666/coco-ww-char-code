@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
   "totalTeams": 60,
-  "totalCodes": 90,
+  "totalCodes": 91,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -3286,7 +3286,7 @@
         "Shorekeeper",
         "Suoming"
       ],
-      "totalCodes": 4,
+      "totalCodes": 5,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hsin_Shorekeeper_Suoming.json",
       "codes": [
         {
@@ -3452,6 +3452,61 @@
               }
             ],
             "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。"
+          }
+        },
+        {
+          "filename": "心锁守·海墟上半_若文_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%94%81%E5%AE%88%C2%B7%E6%B5%B7%E5%A2%9F%E4%B8%8A%E5%8D%8A_%E8%8B%A5%E6%96%87_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%94%81%E5%AE%88%C2%B7%E6%B5%B7%E5%A2%9F%E4%B8%8A%E5%8D%8A_%E8%8B%A5%E6%96%87_1.0.0.zip",
+          "name": "心锁守·海墟上半",
+          "description": "心锁守·海墟上半特化，适用于满协奏、零共鸣能量起手。\n场景：海墟\n定位：海墟上半\n样本：2链1精守岸人 0链1精锁暝 6链1精心\n位置：1号位守岸人 2号位锁暝 3号位心\n共效：守岸人 260 锁暝 130 心 125\n基于楽山「心锁守轮椅轴」2.0.1。编队 1 守岸人、2 锁暝、3 心，心使用共鸣模态·同奏。配装字段沿用底轴样本。\n按 F 后起手门槛为 0.5 秒。首轮守交棒给心，心转相后切锁；锁的大招就绪则开大，否则用协奏交棒。守的星域顺延，心二段后接回原循环。\n万阙垂天就绪后逐帧确认目标，等候上限 1.5 秒，到点仍可用就直接放，按当前轮次收尾。\n在 coco-ww v4.0.18 的海墟上半跑轴中，已观察到原循环内等到目标后放二段大，未见因等待额外换人。",
+          "author": "若文",
+          "version": "1.0.0",
+          "team": "Hsin, Shorekeeper, Suoming",
+          "members": [
+            "Hsin",
+            "Shorekeeper",
+            "Suoming"
+          ],
+          "size": 71022,
+          "sizeFormatted": "69.36 KB",
+          "timestamp": 1798794515,
+          "modifiedAt": "2027-01-01T09:08:35.000Z",
+          "style": "wastes_upper",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "wastes"
+            ],
+            "style": "wastes_upper",
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "心锁守·海墟上半特化，适用于满协奏、零共鸣能量起手。\n基于楽山「心锁守轮椅轴」2.0.1。编队 1 守岸人、2 锁暝、3 心，心使用共鸣模态·同奏。配装字段沿用底轴样本。\n按 F 后起手门槛为 0.5 秒。首轮守交棒给心，心转相后切锁；锁的大招就绪则开大，否则用协奏交棒。守的星域顺延，心二段后接回原循环。\n万阙垂天就绪后逐帧确认目标，等候上限 1.5 秒，到点仍可用就直接放，按当前轮次收尾。\n在 coco-ww v4.0.18 的海墟上半跑轴中，已观察到原循环内等到目标后放二段大，未见因等待额外换人。"
           }
         },
         {
