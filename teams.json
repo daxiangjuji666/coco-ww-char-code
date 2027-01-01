@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 59,
-  "totalCodes": 87,
+  "totalTeams": 60,
+  "totalCodes": 90,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -1887,7 +1887,7 @@
         "Suisui",
         "Yangyang: Xuanling"
       ],
-      "totalCodes": 2,
+      "totalCodes": 3,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Chisa_Suisui_Yangyang_Xuanling.json",
       "codes": [
         {
@@ -1998,6 +1998,61 @@
               }
             ],
             "notes": "秧千穗2羽1苍4R轴\n实机已跑通，演示视频可以查看B站，与作者ID同名\n建议游戏环境在不开启游戏内插帧（可以开N卡插帧）的情况下，稳定在60帧及以上，且网络环境稳定。"
+          }
+        },
+        {
+          "filename": "秧千穗·稳定4R_Tomoyo_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%A7%A7%E5%8D%83%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E7%A7%A7%E5%8D%83%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+          "name": "秧千穗·稳定4R",
+          "description": "120 秒矩阵｜穗穗起手，一羽一苍，目标 4R、4 羽重、4 苍重。不是双羽轴。\n1 秧秧·玄翎 / 2 千咲（轻云，无常凶鹭）/ 3 穗穗。开场先切 3。穗穗确认三格芳菲信，千咲锯 E 后点凶鹭；变奏交接核对协奏和头像白圈。秧秧羽重 → R → 湮象风华 → 强化 E → 苍重。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n实战原型一局 16106 分，后三轮穗穗入场均确认金底，四轮结束余约 10 秒。此版优先完整循环，不追求极限补刀。三次金底不代表每段伤害都吃到所有增益。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「秧千穗」2.0.0 改排，参考 WuWaLab 的 Wind #2159 与 Ken Rurouni #1623，沿用部分识图及队友交接代码。",
+          "author": "Tomoyo",
+          "version": "1.0.0",
+          "team": "Chisa, Suisui, Yangyang: Xuanling",
+          "members": [
+            "Chisa",
+            "Suisui",
+            "Yangyang: Xuanling"
+          ],
+          "size": 53225,
+          "sizeFormatted": "51.98 KB",
+          "timestamp": 1798794507,
+          "modifiedAt": "2027-01-01T09:08:27.000Z",
+          "style": "advanced",
+          "details": {
+            "version": 1,
+            "style": "advanced",
+            "scenes": [
+              "matrix"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "YangYangSp",
+                "chain": 3,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Chisa",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 1,
+                "er": null
+              }
+            ],
+            "notes": "120 秒矩阵｜穗穗起手，一羽一苍，目标 4R、4 羽重、4 苍重。不是双羽轴。\n1 秧秧·玄翎 / 2 千咲（轻云，无常凶鹭）/ 3 穗穗。开场先切 3。穗穗确认三格芳菲信，千咲锯 E 后点凶鹭；变奏交接核对协奏和头像白圈。秧秧羽重 → R → 湮象风华 → 强化 E → 苍重。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n实战原型一局 16106 分，后三轮穗穗入场均确认金底，四轮结束余约 10 秒。此版优先完整循环，不追求极限补刀。三次金底不代表每段伤害都吃到所有增益。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「秧千穗」2.0.0 改排，参考 WuWaLab 的 Wind #2159 与 Ken Rurouni #1623，沿用部分识图及队友交接代码。"
           }
         }
       ]
@@ -3106,7 +3161,7 @@
         "Rover",
         "Suisui"
       ],
-      "totalCodes": 1,
+      "totalCodes": 2,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hsin_Rover_Suisui.json",
       "codes": [
         {
@@ -3163,6 +3218,62 @@
               }
             ],
             "notes": "心雷穗轮椅轴 \n实机已跑通 复现难度低 轴参考B站UP长风ei 可以自己去看流程\n心雷穗 v1.1.0 优化说明（相对 v1.0.0）\n【心】\n1. 转相提速：应世心一清空就松开重击（步红尘不会被打断），从这一刻起连按 R，转相一解锁就放出。实机从清空到转相出手 1.8～2.2 秒。\n2. 万阙垂天能量不够时先攒：临寰宇之后认不出万阙垂天图标，说明大招能量不够。以前直接不放，心会一直留在照世相；现在先普攻攒能量（最多 5 秒），认出来再放，按了没出就再攒一下重按。实在攒不到还是不按 R（防止放成借相）。\n3. 万阙垂天如果把这一波怪清掉了，会等新怪刷出来（最多 4 秒）再变奏穗穗。穗穗变奏入场要打中怪才回协奏，打空的话后面大招前协奏不够；而且濯雨时从变奏那一刻才开始算，等这一下不耽误。\n\n【穗穗】\n1. 大招前协奏不到 82% 一定先补够（大招只回 20 协奏），不再因为\"濯雨时快结束\"跳过补协奏，保证大招后能变奏雷主。\n\n【通用】\n1. 修正协奏环误读：框架偶尔把已经满了的协奏环读成 99%（环满了但没认成闭合），导致多打好几下普攻才切人。现在面积已满、连续 3 帧就当满。\n\n【实机】\n10 月 9 日跑了 3 圈循环：转相在应世心清空后 1.8～2.2 秒出手；每圈万阙垂天清场后等新怪 0.15～2.2 秒再变奏穗穗。\n\n【注意】\n- 清场后等新怪最多 4 秒，整场打完等不到会照常切人。\n备注：带新雷套 首位3C声骸"
+          }
+        },
+        {
+          "filename": "心雷穗·稳定4R_Tomoyo_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%9B%B7%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E5%BF%83%E9%9B%B7%E7%A9%97%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+          "name": "心雷穗·稳定4R",
+          "description": "120 秒矩阵｜穗穗起手，首轮穿插雷主，目标 4 次万阙垂天落伤。\n1 心（电磁）/ 2 漂泊者（导电）/ 3 穗穗。开场先切 3。穗穗→雷主→穗穗→雷主变奏→心变奏→穗穗。确认协奏和头像后再交接，换波时等新血条。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9847 分，末击时倒计时 90.76 / 59.49 / 32.29 / 2.69 秒。第二轮换怪超出 14 秒参考窗约 0.76 秒。针对凶鹭的额外闪避在投稿版增加标题复核，非通用自动闪避。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「心雷穗」1.1.0（原轴参考长风ei）；首轮穗穗穿插雷主参考 jellyjujube012 的双亭思路。",
+          "author": "Tomoyo",
+          "version": "1.0.0",
+          "team": "Hsin, Rover, Suisui",
+          "members": [
+            "Hsin",
+            "Rover",
+            "Suisui"
+          ],
+          "size": 51585,
+          "sizeFormatted": "50.38 KB",
+          "timestamp": 1798794507,
+          "modifiedAt": "2027-01-01T09:08:27.000Z",
+          "style": "advanced",
+          "details": {
+            "version": 1,
+            "style": "advanced",
+            "scenes": [
+              "matrix"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Hsin",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 126
+              },
+              {
+                "char": "Rover",
+                "chain": 2,
+                "weapon": "other",
+                "weapon_name": "千古洑流",
+                "refine": 1,
+                "er": 145,
+                "form": "electro"
+              },
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "120 秒矩阵｜穗穗起手，首轮穿插雷主，目标 4 次万阙垂天落伤。\n1 心（电磁）/ 2 漂泊者（导电）/ 3 穗穗。开场先切 3。穗穗→雷主→穗穗→雷主变奏→心变奏→穗穗。确认协奏和头像后再交接，换波时等新血条。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9847 分，末击时倒计时 90.76 / 59.49 / 32.29 / 2.69 秒。第二轮换怪超出 14 秒参考窗约 0.76 秒。针对凶鹭的额外闪避在投稿版增加标题复核，非通用自动闪避。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n基于楽山「心雷穗」1.1.0（原轴参考长风ei）；首轮穗穗穿插雷主参考 jellyjujube012 的双亭思路。"
           }
         }
       ]
@@ -4450,6 +4561,74 @@
             "matrix",
             "tower"
           ]
+        }
+      ]
+    },
+    {
+      "team": "Iuno, Lynae, Mornye",
+      "slug": "Iuno_Lynae_Mornye",
+      "members": [
+        "Iuno",
+        "Lynae",
+        "Mornye"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Iuno_Lynae_Mornye.json",
+      "codes": [
+        {
+          "filename": "月琳莫·稳定4R_Tomoyo_1.0.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E6%9C%88%E7%90%B3%E8%8E%AB%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/%E6%9C%88%E7%90%B3%E8%8E%AB%C2%B7%E7%A8%B3%E5%AE%9A4R_Tomoyo_1.0.0.zip",
+          "name": "月琳莫·稳定4R",
+          "description": "120 秒矩阵｜莫宁起手，目标 4 次反演、4R、8 弓 E、4 满月。\n1 尤诺 / 2 琳奈 / 3 莫宁。开场先切 3。莫宁空中反演后交接，琳奈延奏直传尤诺；每轮两次弓 E，满月收尾。共效按能正常循环配置。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9144 分，第 4 次满月后余 4.91 秒。转火、受击或协奏不足会拉长循环，第二轮有增益超窗风险。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n轮转参考 WuWaLab #890（Atyro）、#451（JekaY）；识图和辅助逻辑参考楽山「日月守」「爱琳莫」「秧千穗」、天煞「月琳维」。",
+          "author": "Tomoyo",
+          "version": "1.0.0",
+          "team": "Iuno, Lynae, Mornye",
+          "members": [
+            "Iuno",
+            "Lynae",
+            "Mornye"
+          ],
+          "size": 25412,
+          "sizeFormatted": "24.82 KB",
+          "timestamp": 1798794507,
+          "modifiedAt": "2027-01-01T09:08:27.000Z",
+          "style": "advanced",
+          "details": {
+            "version": 1,
+            "style": "advanced",
+            "scenes": [
+              "matrix"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Iuno",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Linnai",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "停驻之烟",
+                "refine": 1,
+                "er": null
+              },
+              {
+                "char": "Mornye",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "异响空灵",
+                "refine": 1,
+                "er": null
+              }
+            ],
+            "notes": "120 秒矩阵｜莫宁起手，目标 4 次反演、4R、8 弓 E、4 满月。\n1 尤诺 / 2 琳奈 / 3 莫宁。开场先切 3。莫宁空中反演后交接，琳奈延奏直传尤诺；每轮两次弓 E，满月收尾。共效按能正常循环配置。\n适用 CocoWW 椰果版 4.0.16 / 4.0.17，16:9、默认键位和界面缩放。开自动战斗、共鸣解放、按 F 开始战斗（等待 0.30 秒）；队伍站稳后手动按一次 F。不要同时运行自动矩阵或其他战斗脚本。\n原型一局 9144 分，第 4 次满月后余 4.91 秒。转火、受击或协奏不足会拉长循环，第二轮有增益超窗风险。\n「稳定」指优先保变奏和关键招式，不保证每局 4R、满增益或固定分数。投稿版内置倒计时模板，使用椰果版原生 F 入口，不含重开工具；普通版仅离线验证。配装是实测参考，并非最低要求。\n轮转参考 WuWaLab #890（Atyro）、#451（JekaY）；识图和辅助逻辑参考楽山「日月守」「爱琳莫」「秧千穗」、天煞「月琳维」。"
+          }
         }
       ]
     },
